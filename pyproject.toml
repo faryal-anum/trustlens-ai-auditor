@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trustlens-ai-auditor"
+version = "1.0.0"
+description = "Dependency free pre deployment trustworthiness auditor for ML and LLM classifiers: fairness, calibration, robustness, drift, explainability, leakage, trust score and release gates."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Faryal Anum" }]
+keywords = [
+    "trustworthy-ai",
+    "fairness",
+    "calibration",
+    "robustness",
+    "drift-detection",
+    "explainability",
+    "model-audit",
+]
+dependencies = []
+
+[project.scripts]
+trustlens = "trustlens.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
